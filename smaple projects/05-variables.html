@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>variables</title>
+     <style></style>
+  </head>
+  <body>
+    <script>
+      let variable1 = 2; // assigning a value to a variable
+      console.log (variable1);
+
+      let calculation = 2 + 2;
+      console.log(calculation);
+      console.log(calculation + variable1);
+
+      let result = variable1 + calculation;
+      console.log(result); 
+
+      let message = 'hello';
+      console.log(message);
+
+      variable1 = 5; //  re-assigning the value of variable1
+      console.log(variable1);
+
+      variable1 = variable1 + 2; // re-assigning the value of variable1
+      console.log(variable1);
+
+      // Variable Declaration
+      var name = "Ajaay";  // 'var' declares a variable (older method)
+      let age = 25;        // 'let' allows reassignment
+      const country = "India"; // 'const' cannot be reassigned
+
+      console.log(name);    // Output: Ajaay
+      console.log(age);     // Output: 25
+      console.log(country); // Output: India
+
+      // Changing Variable Values
+      age = 26;  // Allowed (because 'age' was declared with let)
+      console.log(age); // Output: 26
+
+      // country = "USA"; // ❌ Error: Assignment to constant variable
+
+      // Variable Types
+      let isLearning = true;  // Boolean
+      let score = 99.5;       // Number (integer or float)
+      let greeting = "Hello"; // String
+      let data = null;        // Null (intentional empty value)
+      let value;              // Undefined (not assigned yet)
+
+      console.log(typeof isLearning); // Output: boolean
+      console.log(typeof score);      // Output: number
+      console.log(typeof greeting);   // Output: string
+      console.log(typeof data);       // Output: object (JavaScript quirk)
+      console.log(typeof value);      // Output: undefined
+
+      // String Concatenation
+      let firstName = "Ajaay";
+      let lastName = "Kumar";
+      let fullName = firstName + " " + lastName; 
+      console.log(fullName); // Output: Ajaay Kumar
+
+      // Template Literals (ES6+)
+      let message = `My name is ${firstName} and I am ${age} years old.`;
+      console.log(message); // Output: My name is Ajaay and I am 26 years old.
+
+      // Using Variables in Conditions
+      if (age > 18) {
+          console.log("You are an adult."); // This will run
+      } else {
+          console.log("You are a minor.");
+      }
+
+      // Arithmetic Operations with Variables
+      let a = 10, b = 5;
+      console.log(a + b);  // 15 (Addition)
+      console.log(a - b);  // 5  (Subtraction)
+      console.log(a * b);  // 50 (Multiplication)
+      console.log(a / b);  // 2  (Division)
+      console.log(a % b);  // 0  (Modulus: Remainder)
+      console.log(a ** b); // 100000 (Exponentiation: 10^5)
+
+      // Variable Scope
+      function testScope() {
+          let localVar = "I exist only inside this function";
+          console.log(localVar);
+      }
+      testScope(); // Output: I exist only inside this function
+      // console.log(localVar); // ❌ Error: localVar is not defined outside function
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM exercises</title>
+  </head>
+  <body>
+    <button class="js-9a-button">9a</button>
+
+    <button class="js-9b-button">9a</button>
+
+    <button class="js-head-button" onclick="displayContent(event)">heads</button>
+    <button class="js-tails-button" onclick="displayContent(event)">tails</button>
+    <p class="js-youChose"></p>
+
+    <input placeholder="Name" class="js-input-value" onclick="submitButton()" onKeydown="displayName(event)">
+    <button class="js-submit-button" onclick="submitButton()" >Submit</button>
+    <p class="js-display"></p>
+    
+
+    <input class="js-9g-input" onkeydown="calculator(event)">
+    <button class="js-9g-button" onclick="nineG()">Calculate</button>
+    <p class="js-9g-display"></p>
+
+    
+
+    <input class="js-9h-input" onkeyup="currentResult()">
+    <p class="js-9h-display"></p>
+    <hr>
+
+   <button onclick="
+    // display the cart quantity on the page  
+    // instead of in the console.
+      displayCartQuantity();
+   ">Show Quantity</button>
+
+   <button onclick="
+      updateCartQuantity(1);
+   ">Add to cart</button>
+
+   <button onclick="
+      updateCartQuantity(2);
+   ">+2</button>
+
+   <button onclick="
+      updateCartQuantity(3);
+   ">+3</button>
+
+   <button onclick="
+      updateCartQuantity(4);
+   ">+4</button>
+
+   <button onclick="
+      updateCartQuantity(5);
+   ">+5</button>
+
+   <button onclick="
+      updateCartQuantity(-1);
+   ">Remove form cart</button>
+
+   <button onclick="
+      updateCartQuantity(-2);
+   ">-2</button>
+
+   <button onclick="
+      updateCartQuantity(-3);
+   ">-3</button>
+
+   <button onclick="
+      
+   ">-3</button>
+
+   <!-- Create an element to display the cart quantity. -->
+   <P class="js-cart-quantity"></P>
+
+   
+    <script>
+      
+      //9a
+      console.log(document.querySelector('.js-9a-button'));
+
+      //9b
+      document.querySelector('.js-9b-button').innerText = '9b';
+      
+      //9c
+      
+      function displayContent(event) {
+
+        const choice = event.target.innerText;
+        console.log(choice)
+
+        if (choice === 'heads') {
+          document.querySelector('.js-youChose').innerText = `You chose: ${choice}`;
+        } else if (choice === 'tails') {
+          document.querySelector('.js-youChose').innerText = `You chose: ${choice}`;
+        }
+      }
+      
+      //9c shortcut
+      
+      function displayContent(event) {
+        const  choice = event.target.innerText;
+        document.querySelector('.js-youChose').innerText = `You choice: ${choice}`;
+      }
+       
+
+      //9d
+      function displayName(event) {
+        if (event.key === 'Enter') {
+          submitButton();
+        } 
+      }
+      function submitButton() {
+       let name =  document.querySelector('.js-input-value');
+       let action = name.value;
+       document.querySelector('.js-display').innerText = `You name is: ${action}`;
+      }
+    
+
+      //9g
+      function calculator(event) {
+        if (event.key === 'Enter') {
+          nineG();
+        }
+
+      }
+
+      function nineG() {
+        let inputElement = document.querySelector('.js-9g-input');
+        let cost = Number(inputElement.value);
+        cost = Math.round(cost);  //round the number 17.9900000000001 to 18
+        
+        if (cost <= 40) {
+          cost = cost + 10;
+        } else {
+          cost
+        }
+
+        document.querySelector('.js-9g-display').innerText = `$${cost}`
+        // document.querySelector('.js-9g-display').innerText = `$${cost.toFixed(2)}` //another way round the number 17.9900000000001 to 18
+        console.log(cost);
+      }
+
+      //9h
+      function currentResult() {
+        let whenever = document.querySelector('.js-9h-input');
+        whenever = whenever.value
+        console.log(whenever)
+        document.querySelector('.js-9h-display').innerText =`${whenever}`
+      }
+
+      //9j
+      let cartQuantity = 0;
+
+      // Display the cart quantity when the page loads.
+      displayCartQuantity();
+
+      function updateCartQuantity(change) {
+
+        if(cartQuantity + change > 10) {
+          alert('The cart is full');
+          return;
+        }
+
+        if(cartQuantity + change < 0) {
+          alert('no enough item in the cart');
+          return;
+        }
+
+        cartQuantity += change;
+ 
+        // Display the cart quantity after updating.
+        displayCartQuantity();
+      }
+
+      function displayCartQuantity() {
+        document.querySelector('.js-cart-quantity').innerText = `cart quantity: ${cartQuantity}`;
+      }
+
+      
+    </script>
+  </body>
+</html>

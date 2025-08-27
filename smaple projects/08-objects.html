@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>objects</title>
+  </head>
+  <body>
+    <script>
+      const product =  {
+        name : 'socks',
+        price : 1090
+      };
+      console.log(product);
+      console.log(product.name);  //product want to access
+      product.name = 'cotton socks';  //change the value in the object
+      console.log(product)
+      product.newproduct = true;  //add new product
+      console.log(product);
+      delete product.price; //delete property
+      console.log(product);
+      
+      //Bracket notation
+      const product2 = {
+        name : 'shirt',
+        'delivery-time' : '1 day'
+      };
+
+      console.log(product2);
+      console.log(product2.name);
+      console.log(product2['name']); //bracket notation used
+      console.log(product2['delivery-time']); //bracket notation used
+
+      console.log(typeof console.log);  //output function
+
+      //JSON (JavaScript Object Notation) is a lightweight data format used to store and exchange data. It is easy to read and write for both humans and machines.
+
+      const jasonstring = JSON.stringify(product2);
+      console.log(jasonstring);
+
+      //object are refernces
+      const object1 = {
+        message : 'hello'
+      };
+      
+      const object2 = object1;
+      object1.message = 'Good job!';
+      console.log(object1)
+      console.log(object2);
+
+      const object3 = {
+        message : 'Good job!'
+      };
+      console.log(object3 === object1);// output:false - this is different refernces
+      console.log(object2 === object1);// output:true - this is same refernces
+
+      //destructuring
+      const object4 = {
+        message : 'Good job!',
+        price: 799
+      };
+      //how to get message out of the object
+      // const message = object4.message; // normal
+
+      //shortcut--destructuring
+
+      const {message, price} = object4; //this is called destructuring
+      console.log(message);
+      console.log(price);
+
+      //shorthand property
+
+      const object5 = {
+        // message : message //what ever inside the message variable subsute into the code.
+        message //it's like the line above.
+       // method: function functin1() {
+       //  console.log('method');
+       // }
+
+       //shortcut
+        method() { //this is called as shorthand method.
+          console.log('method'); //it's like the line above.
+        }
+      };
+      console.log(object5)
+      object5.method();
+
+
+
+
+
+    </script>
+  </body>
+</html> 

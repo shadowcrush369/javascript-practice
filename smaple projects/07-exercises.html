@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>lesson 7 exercises-function 7a</title>
+    <style> 
+      *{
+        background-color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      
+      //question no: 7c.
+      function greet(name) {
+        if (!name) {
+         console.log('Hi there!');
+      } else {
+          console.log(`Hello ${name}`);
+      }
+      }
+      
+      greet()
+      greet()
+      greet('simon')
+      
+      
+      //question no: 7d.
+      // this is my code.
+      let fahrenheit = '';
+
+      function convert(celsiusTemperature) {
+        fahrenheit = ( celsiusTemperature * 9 / 5) + 32;
+        console.log(fahrenheit);
+      }
+
+      convert(25)
+
+      //this is ai code write professonlay 
+
+      /*🚨 Why Avoid Global Variables for Storing Results?
+      Unnecessary memory usage – If you're only using the result temporarily, there's no need to store it globally.
+
+      Risk of accidental modification – Global variables can be changed anywhere in the code, which may cause unexpected bugs.
+
+      Function reusability – A function should return a result instead of modifying a global variable. This makes it easier to use in different situations.*/
+
+      //convert to fahrenheit 
+      function convertToFahrenheit(celsiusTemperature) {
+        return (celsiusTemperature * 9 / 5) + 32;
+      }
+
+      console.log(convertToFahrenheit(25)); // Output: 77
+
+      //convert to celsius
+      function convertToCelsius(celsiusTemperature) {
+        return (celsiusTemperature -32) * 5/9;
+      }
+
+      console.log(convertToCelsius(86));
+
+      function convertTemperature(degree,unit) {
+        if (unit === 'C') {
+          return (degree * 9/5) + 32 + 'F';
+
+        } else if (unit === 'F') {
+          
+          return ((degree  -32) * 5/9 ) + 'C';
+
+        } else {
+            return 'Invalid unit'
+        }
+      }
+
+      console.log(convertTemperature(86,'F'));
+      console.log(convertTemperature(25,'C'));
+
+    //question no: 7g
+
+      function convertLength(length, from, to) {
+        if (from === 'miles' && to === 'km') {
+          return (length * 1.6) + 'km'; //comvert miles to km
+        } else if (from === 'km' && to === 'miles') {
+          return (length / 1.6) + 'miles'; //convert km to miles
+        } else if (from === 'km' && to === 'km') {
+          return length + ""+ to ; // if same unit, return as is
+        }
+
+      }
+
+      console.log (convertLength(50,'miles','km'));
+      console.log (convertLength(32,'km','miles'));
+      console.log (convertLength(50,'km','km'))
+
+    //question no: 7h
+
+    function convertToFeet(length, from, to) {
+      if (from === 'miles' && to === 'km') {
+        return (length * 1.6) + 'km'; //convert miles to km
+      } else if (from === 'miles' && to === 'ft') {
+        return (length * 5280) + 'ft'; //convert miles to ft
+      } else if (from === 'km' && to === 'ft') {
+        return (length * 3281) + 'ft'; //convert km to ft
+
+      //question no: 7i 
+      } else {
+        return (`invalid unit ${from}`);
+      }
+    }
+     
+      console.log(convertToFeet(5,'miles','km'));
+      console.log(convertToFeet(5,'miles','ft'));
+      console.log(convertToFeet(5,'km','ft'));
+      console.log(convertToFeet(5,'ibl','ibl'));
+
+      
+
+   
+
+    </script>
+  </body>
+</html>

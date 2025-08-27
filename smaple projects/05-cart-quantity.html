@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>cart-quantity</title>
+    <style></style>
+  </head>
+  <body>
+    <button
+      onclick ="console.log(`cart Quantity ${cartQuantity}`)  //script la erukuratha button click panum podhu console la print pannum" 
+    > show quantity</button> 
+
+    <button
+      onclick="cartQuantity ++; //shortcut for cart quantity la 1 add pandrathuku.
+      console.log(`cart Quantity ${cartQuantity}`); //console la interpolataion use panni cart quantity value print pannurom."
+    >Add to cart</button>   
+
+    <button
+      onclick="cartQuantity += 2; //shortcut for cart quantity la 2 add pannurom.
+      console.log(`cart Quantity ${cartQuantity}`);"
+    >+2</button> 
+
+    <button
+      onclick ="
+      cartQuantity = cartQuantity + 3;  //+3 add pannurom.
+      console.log(`cart Quantity ${cartQuantity}`);"
+    >+3</button> 
+
+    <button
+      onclick="
+      cartQuantity = 0; //reset pannurom.
+      console.log('cart was reset.'); //fist entha message ha print pannanum.
+      console.log(`cart Quantity ${cartQuantity}`);"
+    >Reset cart</button> 
+
+    <script>
+      let cartQuantity = 0; //ethu than cart quantity
+    </script>
+  </body>
+</html>

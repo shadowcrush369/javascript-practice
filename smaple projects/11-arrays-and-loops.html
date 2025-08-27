@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Arrays and Loops</title>
+  </head>
+  <body>
+    <script>
+      /*
+      const myArray = [10,20,30]  //this array crate used to square bracket[]
+      console.log(myArray);
+
+      console.log(myArray[1]);  //get the value inside of array use[1]
+
+      // inside an array we can put any type of value
+      [1, 'hello', true, {name: 'socks'}, [1,2]] // array is also a value
+
+      // array have a weird behavior
+      console.log(typeof[1,2]); //an array is an object (it's special type of object)
+
+      // check something is specifically an array
+      console.log(Array.isArray([1,2]));
+
+      // how many value in this arrays
+      console.log(myArray.length);
+
+      // add end of the array
+      myArray.push(100);
+      console.log(myArray);
+
+      // remove
+      myArray.splice(0,1);  // 1.index we want to remove, 2.number of values to remove.
+      console.log(myArray);
+      */
+
+      /*
+      //  while loop 
+      let i = 1;
+
+      while (i <= 5) {
+        console.log(i);
+        i = i + 1;
+      }
+
+      // for loop 
+      for (let i = 1; i <= 5; i++) {
+        console.log(i)
+      }
+
+      // non-standard loop
+      let randomNumber = 0;
+
+      while (randomNumber <= 0.5) {
+        randomNumber = Math.random();
+      }
+
+      console.log(randomNumber);
+      
+
+      // looping through an array
+      const todolist = [
+        'makes dinner',
+        'wash dishes',
+        'watch youtube'
+      ]
+
+      for (let i = 0; i <= todolist.length; i++) {
+       const value = todolist[i]  // i = index
+       console.log(value);
+      }
+    */
+
+      // accumlator pattern
+      const nums = [1, 1, 3]
+      let total = 0;  //Accumlator variable
+
+      for (let i = 0; i < nums.length; i++) {
+        const num = nums[i];
+        total += num;
+      }
+      console.log(total);
+
+      // double numbers 
+      const numsDuble = [];
+
+      for (let i = 0; i < nums.length; i++) {
+        const num = nums[i];
+        numsDuble.push(num*2);
+      }
+      console.log(numsDuble);
+
+       
+    </script>
+  </body>
+</html>

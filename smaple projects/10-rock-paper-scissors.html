@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissors</title>
+
+    <link 
+    rel="stylesheet"
+    href="styles/10-rock-paper-scissors.css">
+     
+  </head>
+  <body>
+    <p>Rock Paper Scissors</p>
+    <!-- 
+    This is called as algorithm:
+    Steps
+    When we click a button:
+    1.computer randomly select a move
+    2.Compare the moves to get the result
+    3.update a score
+    3.Display the result and score in a popup. 
+    -->
+   <button onclick="
+      playGame('rock');//add parameter
+     " class="move-button">
+     <img src="images/rock-emoji.png" class="move-icon"> 
+   </button>
+    
+    <button onclick ="
+      playGame('paper');//add parameter 
+      " class="move-button">
+    <img src="images/paper-emoji.png" class="move-icon">
+    </button>
+      
+    <button onclick = "
+      playGame('scissors');//add parameter
+     " class="move-button">
+      <img src="images/scissors-emoji.png" class="move-icon">
+    </button>
+
+    <p class="js-result result"></p>
+    <p class="js-moves"></p>
+    <p class="js-Score score"></p>
+
+    <!--Resert the score--> 
+    <button onclick="
+      score.wins = 0;
+      score.lose = 0;
+      score.Tie = 0; 
+      
+      updateScoreElement();
+    " class="reset-score-button">Resert</button>
+
+    <script src="scripts/10-rock-paper-scissors.js"></script>
+    
+  </body>
+</html>

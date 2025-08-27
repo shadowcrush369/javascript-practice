@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Advanced fucntions</title>
+  </head>
+  <body>
+    <button class="js-button">Click</button>
+    <script>
+      
+      
+      /*
+      SUMMARIZE
+        Function are value anything we can do with a value. we can aslo do with a function.
+      */
+     
+       
+      greeting(); //HOISTING
+      function greeting () {
+        console.log('hello');
+      }
+
+      const num = 2;
+      const fucntion1 = function() { // Hoisting dosen't work in variable contian function.     
+        console.log('hello2');
+      }
+
+      console.log(fucntion1);
+      console.log(typeof fucntion1);
+      fucntion1();
+
+      /*
+      what else can we do with a value?
+      -save a value in an object
+
+      method 
+      Funciton saved inside an object
+      */
+
+      const object1 = {
+        num: 2,
+        fun: function greeting(){
+           console.log('hello3')
+        }
+      };
+     object1.fun();
+
+     /*
+      Passing a function into another function 
+     */
+
+     function run(param) {
+      param(); 
+     }
+     run(function() { // is called callback fucntion   
+      console.log('hello4');
+     });
+
+     //---ASYNCHRONOUS---
+
+     /*
+     setTimeout();
+     allows us to run a function in the future
+     */
+
+     setTimeout(function() {  //setTimeout() is Asynchronous code.
+      console.log('timeout1');
+      console.log('timeout2'); 
+     }, 3000);  // it's buld a function.
+
+     console.log('next line')
+
+     /*
+     setinterval();
+      it will keep running the function every 3 seconds.
+     */
+
+     setInterval(function(){
+      console.log('interval');
+     }, 3000);
+
+     console.log('next line 2');
+     
+     /*
+     Another way to loop through array
+     .forEach()
+     */
+
+     [
+      'make dinner',
+      'wash dishes',
+      'watch youtube'
+     ].forEach(function(value, index){
+      console.log(index);
+      console.log(value);
+     });
+
+    //lesson 12 - part Advance function 
+    //Normal fucntion 
+    const regularFuntion = function() {
+      console.log('hello');
+    };
+    regularFuntion();
+
+    //Arrow function 
+    const arrowFunction = () => {
+      console.log('hello2');
+    };
+    console.log(arrowFunction());
+    
+    //without using() parameter worked
+
+    const onParam = param => {
+      console.log(param + 1);
+    };
+    console.log(onParam(2));
+
+    //online write code using arrow fucntion
+
+    const online = () => 2+3; // without using {} worked inside a fucntion 
+    console.log(online());
+
+   //Arrow function use inside an object
+   const object2 = {
+    method: () => {
+
+    },
+    method () {// shorthand method syntax - actullay easyer to read in arrow fucntion
+
+    }
+   }
+
+   //.addEventListener()
+
+   const buttonElement = document.querySelector('.js-button');
+
+   const eventlistener = () => {
+    console.log('click');
+   };
+
+   buttonElement.addEventListener('click', eventlistener);  // addeventlistener 
+
+   buttonElement.removeEventListener('click', eventlistener); // remove event listener
+
+   buttonElement.addEventListener('click', () => {  // Addeventlistener let us add multiple listenrs to one event.
+    console.log('click2');
+   })
+    </script>
+  </body>
+</html>

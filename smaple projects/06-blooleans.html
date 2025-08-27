@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>booleans</title>
+  </head>
+  <body>
+    <script>
+      if(false){
+        console.log('hello');
+      }
+      else{
+        console.log('else');
+      }
+
+      const age = 18;//const la value change panna mudiyathu. only fixed value.
+
+      if(age > 18){
+        console.log('you can viote');
+      }
+      else if(age === 18){
+        console.log('you can applied for voter id');
+      }
+      else{
+        console.log('you can do nothing');
+      }
+
+      // Boolean Values
+      let isCodingFun = true;  // 'isCodingFun' is a boolean variable with the value 'true'
+      let isSleeping = false;   // 'isSleeping' is a boolean variable with the value 'false'
+
+      console.log(isCodingFun); // Output: true
+      console.log(isSleeping);  // Output: false
+
+      // Boolean from Comparisons
+      let x = 10;
+      let y = 5;
+      console.log(x > y);  // true, because 10 is greater than 5
+      console.log(x < y);  // false, because 10 is not less than 5
+
+      // Boolean Conversion (Truthy & Falsy Values)
+      console.log(Boolean(1));    // true (Non-zero numbers are truthy)
+      console.log(Boolean(0));    // false (0 is falsy)
+      console.log(Boolean(""));   // false (Empty string is falsy)
+      console.log(Boolean("JS"));// true (Non-empty string is truthy)
+      console.log(Boolean(null));// false (null is falsy)
+      console.log(Boolean(undefined)); // false (undefined is falsy)
+
+      // Boolean in Conditional Statements
+      if (isCodingFun) {
+          console.log("Keep learning JavaScript!"); // This will run because isCodingFun is true
+      } else {
+          console.log("Take a break.");
+      }
+
+      // Boolean in Logical Operators
+      console.log(true && false); // false (AND operator: both must be true)
+      console.log(true || false); // true (OR operator: at least one must be true)
+      console.log(!true);         // false (NOT operator: inverts the value)
+
+    </script>
+  </body>
+</html>

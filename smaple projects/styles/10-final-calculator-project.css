@@ -1,0 +1,29 @@
+* {
+  background-color: black;
+  color: white;
+}
+
+div {
+  margin: 70px 170px;
+}
+
+button {
+  border: none;
+  border-radius: 50%;
+  background-color: #3d3d3d ;
+  color: white;
+  width: 55px;
+  height: 55px;
+  font-size: 16px;
+  cursor: pointer;
+  margin:1px;
+}
+
+.orange {
+  background-color: orange;
+}
+
+p{
+  font-size: 35px;
+  font-family: Arial;
+}

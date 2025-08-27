@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM</title>
+  </head>
+  <body> 
+    <button>hello</button>
+
+    <button class="js-button">Second button</button> <!-- why write (js- button) this class represent using javaScript-->
+
+    <script>
+      /*
+      console.log(document.title);
+      document.title = 'changed'; //link to the title property
+
+      console.log(document.body); //put the body element into the javascripy. 
+      console.log(typeof document.body);  //html element convert to javascript object
+
+      console.log(document.body.innerHTML);
+      document.body.innerHTML = 'Changed';  //change all  HTML element.   
+      document.body.innerHTML = '<button>Good job!</button>';  //change all HTML code create a button.   
+      */
+
+      /*
+      document.body.innerHTML = 'hello';
+      document.title = 'Good job!';
+      */
+
+      console.log(document.querySelector('button'));  //first button element in the page put it inside the javascript. 
+
+      document.querySelector('button').innerHTML = 'changed';  //changed the inside the button element hello-changed.
+
+      const buttonElement = document.querySelector('.js-button'); // (.js-button) is class selector using to get the HTML element.
+      console.log(buttonElement);
+
+
+
+
+    </script>
+  </body>
+</html>
